@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-23T19:15:44.503Z",
+  "generatedAt": "2026-11-30T20:17:05.157Z",
   "preview": false,
   "window": {
-    "start": "2026-10-12",
-    "end": "2026-11-23",
+    "start": "2026-10-19",
+    "end": "2026-11-30",
     "weeks": 6
   },
   "stores": [
@@ -26,7 +26,7 @@
   "highScore": {
     "rank": 2,
     "name": "kobac",
-    "rating": 1627
+    "rating": 1621
   },
   "players": [
     {
@@ -37,20 +37,20 @@
       "rank": 2,
       "optedIn": true,
       "name": "kobac",
-      "rating": 1627,
-      "previousRank": 1,
+      "rating": 1621,
+      "previousRank": 2,
       "matches": {
-        "w": 22,
+        "w": 20,
         "l": 6,
         "d": 0
       },
       "games": {
-        "w": 46,
-        "l": 20
+        "w": 42,
+        "l": 22
       },
-      "leagueEvents": 8,
+      "leagueEvents": 9,
       "ratedEvents": 9,
-      "ratedMatches": 28
+      "ratedMatches": 26
     },
     {
       "rank": 3,
@@ -82,22 +82,7 @@
     },
     {
       "rank": 10,
-      "optedIn": true,
-      "name": "Greg - Vampire Potato",
-      "rating": 1511,
-      "previousRank": 10,
-      "matches": {
-        "w": 13,
-        "l": 12,
-        "d": 2
-      },
-      "games": {
-        "w": 29,
-        "l": 26
-      },
-      "leagueEvents": 8,
-      "ratedEvents": 9,
-      "ratedMatches": 27
+      "optedIn": false
     },
     {
       "rank": 11,
@@ -117,22 +102,7 @@
     },
     {
       "rank": 15,
-      "optedIn": true,
-      "name": "Mark",
-      "rating": 1481,
-      "previousRank": 15,
-      "matches": {
-        "w": 22,
-        "l": 22,
-        "d": 2
-      },
-      "games": {
-        "w": 55,
-        "l": 50
-      },
-      "leagueEvents": 10,
-      "ratedEvents": 15,
-      "ratedMatches": 46
+      "optedIn": false
     },
     {
       "rank": 16,
@@ -145,25 +115,40 @@
     {
       "rank": 18,
       "optedIn": true,
-      "name": "Inkchantress (Ashley)",
-      "rating": 1469,
-      "previousRank": 23,
+      "name": "Greg - Vampire Potato",
+      "rating": 1490,
+      "previousRank": 10,
       "matches": {
-        "w": 13,
+        "w": 17,
         "l": 18,
-        "d": 0
+        "d": 2
       },
       "games": {
-        "w": 32,
-        "l": 41
+        "w": 40,
+        "l": 42
       },
-      "leagueEvents": 8,
-      "ratedEvents": 11,
-      "ratedMatches": 31
+      "leagueEvents": 11,
+      "ratedEvents": 12,
+      "ratedMatches": 37
     },
     {
       "rank": 19,
-      "optedIn": false
+      "optedIn": true,
+      "name": "Mark",
+      "rating": 1485,
+      "previousRank": 15,
+      "matches": {
+        "w": 20,
+        "l": 22,
+        "d": 2
+      },
+      "games": {
+        "w": 52,
+        "l": 52
+      },
+      "leagueEvents": 14,
+      "ratedEvents": 15,
+      "ratedMatches": 44
     },
     {
       "rank": 20,
@@ -180,15 +165,42 @@
     {
       "rank": 23,
       "optedIn": false
+    },
+    {
+      "rank": 24,
+      "optedIn": false
+    },
+    {
+      "rank": 25,
+      "optedIn": false
+    },
+    {
+      "rank": 26,
+      "optedIn": true,
+      "name": "Inkchantress (Ashley)",
+      "rating": 1433,
+      "previousRank": 18,
+      "matches": {
+        "w": 11,
+        "l": 21,
+        "d": 1
+      },
+      "games": {
+        "w": 33,
+        "l": 48
+      },
+      "leagueEvents": 11,
+      "ratedEvents": 12,
+      "ratedMatches": 33
     }
   ],
   "diagnostics": {
-    "eligiblePlayers": 23,
+    "eligiblePlayers": 26,
     "optedInEligiblePlayers": 4,
-    "events": 31,
-    "totalRounds": 112,
-    "totalRatedMatches": 448,
-    "skippedByes": 32,
+    "events": 30,
+    "totalRounds": 98,
+    "totalRatedMatches": 371,
+    "skippedByes": 29,
     "skippedMissingIdentity": 0,
     "fetchFailures": 0
   }
